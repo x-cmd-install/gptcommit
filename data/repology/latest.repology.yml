@@ -77,6 +77,17 @@
     - raphael@megzari.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: gptcommit
+  visiblename: gptcommit
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Git prepare-commit-msg hook for authoring commit messages with GPT-3
+  maintainers:
+    - raphael@megzari.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gptcommit
   visiblename: gptcommit
