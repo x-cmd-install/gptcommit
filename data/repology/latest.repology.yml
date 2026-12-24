@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: gptcommit
+  visiblename: gptcommit
+  version: 0.5.17
+  origversion: null
+  status: outdated
+  summary: Git prepare-commit-msg hook for authoring commit messages with GPT-3
+  maintainers:
+    - raphael@megzari.com
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: gptcommit-bin
   binname: gptcommit-bin
@@ -55,17 +66,6 @@
     - raphael@megzari.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: gptcommit
-  visiblename: gptcommit
-  version: 0.5.17
-  origversion: null
-  status: outdated
-  summary: Git prepare-commit-msg hook for authoring commit messages with GPT-3
-  maintainers:
-    - raphael@megzari.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: gptcommit
   visiblename: gptcommit
@@ -97,5 +97,29 @@
   summary: Git prepare-commit-msg hook for authoring commit messages with GPT-3
   maintainers:
     - raphael@megzari.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gptcommit-bin
+  binname: gptcommit-bin
+  visiblename: gptcommit-bin
+  version: 0.5.10
+  origversion: 0.5.10-1
+  status: outdated
+  summary: A git prepare-commit-msg hook for authoring commit messages with GPT-3.
+  maintainers:
+    - travismtg@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gptcommit-git
+  binname: gptcommit-git
+  visiblename: gptcommit-git
+  version: 0.1.16.108.g6ee5bc5
+  origversion: 0.1.16.108.g6ee5bc5-1
+  status: rolling
+  summary: A git prepare-commit-msg hook for authoring commit messages with GPT-3.
+  maintainers:
+    - icepie@aur
   licenses:
     - MIT
